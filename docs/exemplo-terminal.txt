@@ -1,0 +1,67 @@
+========================================
+       CONSULTOR DE AMORTIZACAO
+     Simulador de Amortizacao V2.0
+========================================
+
+O que voce esta financiando?
+1 - Imovel
+2 - Veiculo
+3 - Maquina ou equipamento
+4 - Outro
+Opcao: 
+Valor do financiamento (R$): Saldo devedor atual (R$): Taxa de juros (% ao ano): Prazo restante (meses): 
+Sistema de amortizacao:
+1 - PRICE
+2 - SAC
+3 - SACRE
+4 - Nao sei
+Opcao: 
+========================================
+O QUE VOCE DESEJA FAZER?
+========================================
+1 - Simular uma estrategia de amortizacao
+2 - Descobrir quanto amortizar para quitar em X anos
+3 - Comparar cenarios de amortizacao mensal
+4 - Descobrir quanto custa adiar a amortizacao
+Opcao: 
+Em quantos anos deseja quitar? 
+========================================
+           META DE QUITACAO
+========================================
+Tipo.....................: IMOVEL
+Sistema..................: PRICE
+
+Saldo devedor atual.......: R$ 250.000,00
+Prazo atual...............: 360 meses
+Equivale a................: 30 anos
+
+Meta desejada.............: 120 meses
+Equivale a................: 10 anos
+
+Extra mensal necessario...: R$ 1.015,25
+
+----------------------------------------
+RESULTADO DA ESTRATEGIA
+----------------------------------------
+Quitacao estimada em......: 120 meses
+Equivale a................: 10 anos
+Data estimada.............: 08/2036
+Tempo economizado.........: 20 anos
+
+Juros sem estrategia......: R$ 675.751,34
+Juros com estrategia......: R$ 180.411,99
+Economia estimada.........: R$ 495.339,35
+
+========================================
+CONCLUSAO
+========================================
+Para atingir sua meta de quitacao em
+10 anos, a amortizacao extra mensal
+estimada e de R$ 1.015,25.
+
+Mantendo essa estrategia, a quitacao
+ocorrera aproximadamente em 10 anos.
+
+A economia estimada em juros sera de R$ 495.339,35.
+
+========================================
